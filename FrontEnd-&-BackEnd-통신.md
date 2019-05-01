@@ -2,7 +2,7 @@
 ---
 ## 1. CORS 이슈
 ### - COR란?
-[참조](https://zamezzz.tistory.com/137)
+* [참조](https://zamezzz.tistory.com/137)
 ### CORS 처리 
 ```
 현재 프로젝트 구조는 http://localhost:3000으로 프론트 웹페이지가 기동하고 있고,
@@ -36,4 +36,15 @@ http 406 오류가 발생할 수 있다.
  - mvc-config에 mvc:annotation-driven 설정 추가.
 4.xx 
 ```
-[참조](https://m.blog.naver.com/PostView.nhn?blogId=javaking75&logNo=220087537903&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+* [참조](https://m.blog.naver.com/PostView.nhn?blogId=javaking75&logNo=220087537903&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+
+
+## 3. Encoding  이슈
+
+```
+front -> backend -> db 통신 시  front , backend,db 간 encoding 형식이 맞지 않아서 
+테이블에 데이터 적재 시  한글이 깨지는 문제가 발생한다. encoding 형식은 UTF-8로 통일하고,
+해당 문제 해결을 위해 post 방식은 spring의 web.xml에 filter를 추가하였고,
+get 방식은 tomcat의 server.xml의URIEncoding="UTF-8" 옵션을 추가하였다.
+```
+* [참조](https://gmlwjd9405.github.io/2019/01/01/spring-utf8.html)
