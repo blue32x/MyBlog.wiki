@@ -22,6 +22,7 @@ JUnit은 컴파일 타임에 JAR로서 링크된다. 프레임워크는 JUnit 3.
 테스트 주도 개발(Test-driven development TDD)은 매우 짧은 개발 사이클을 반복하는 소프트웨어 개발 프로세스 중 하나이다. 개발자는 먼저 요구사항을 검증하는 자동화된 테스트 케이스를 작성한다. 그런 후에, 그 테스트 케이스를 통과하기 위한 최소한의 코드를 생성한다. 마지막으로 작성한 코드를 표준에 맞도록 리팩토링한다. 이 기법을 개발했거나 '재발견' 한 것으로 인정되는 Kent Beck은 2003년에 TDD가 단순한 설계를 장려하고 자신감을 불어넣어준다고 말하였다.
 ```
 [참조](https://ko.wikipedia.org/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8_%EC%A3%BC%EB%8F%84_%EA%B0%9C%EB%B0%9C)
+
 [TTD란 설명굳](https://gmlwjd9405.github.io/2018/06/03/agile-tdd.html)
 
 
@@ -85,5 +86,6 @@ public class ExtSpringJUnit4ClassRunner  extends SpringJUnit4ClassRunner{
 
 ```
 [참조1](https://ryoostar.tistory.com/103)
+
 [참조2](https://lancerme.tistory.com/3)
   
